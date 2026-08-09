@@ -1,0 +1,32 @@
+# ----------------------------------------------------------------- models
+# The INT8 ONNX (41 MB) is committed. These two are 165 MB each and rebuilt
+# by `python train.py` in about a minute.
+segmentation_model.pkl
+segmentation_model.onnx
+*.onnx.data
+
+# ---------------------------------------------------------------- dataset
+# CamVid carries its own terms. data.py downloads it into ~/.fastai/data;
+# only codes.txt (the class names) is kept here, so inference works without it.
+data/*
+!data/codes.txt
+
+# Output written by predict.py
+predictions/
+
+# --------------------------------------------------------------- python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------ environments
+venv/
+.venv/
+env/
+*env/
+
+# ------------------------------------------------------------------ misc
+.DS_Store
+.vscode/
+.idea/

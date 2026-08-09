@@ -1,0 +1,17 @@
+# Inference -- everything predict.py needs. No PyTorch, no fastai.
+numpy>=1.24
+pillow>=10.0
+onnxruntime>=1.16
+
+# Training only -- needed by data.py, train.py and the notebook.
+# Skip these if you just want to segment images with the shipped model.
+fastai>=2.7
+torch>=2.0
+torchvision>=0.15
+onnx>=1.15
+onnxscript>=0.1        # torch.onnx.export imports this even with dynamo=False
+matplotlib>=3.7
+notebook>=7.0
+
+# For a CUDA build of PyTorch, install it from the PyTorch index instead:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
